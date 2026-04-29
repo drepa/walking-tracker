@@ -146,7 +146,7 @@ export default function Home() {
         </label>
 
         <button
-          onClick={addWalk}
+          onClick={() => addWalk()}
           style={{
             padding: 14,
             borderRadius: 12,
